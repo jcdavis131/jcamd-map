@@ -1,4 +1,6 @@
-# Embedding Atlas
+# jcamd-map
+
+This map is moving to [groundtruth](https://github.com/jcdavis131/groundtruth). Projects are cut over one at a time after live checks; see groundtruth for current status.
 
 **Ask eye about a US place and get a cited, dated public record: where it comes from, when it was read, and what it leaves out.**
 
